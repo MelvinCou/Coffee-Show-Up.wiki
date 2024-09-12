@@ -21,4 +21,5 @@ Aspect du jeu à définir.
 ## Actions pour la semaine prochaine
 * Réflexion sur un scénario autour d'une énigme "objet" => Jolan et Julie (équipe J).
 * Réflexion sur le scénario autour d'une énigme "audio-imagé) => Mélodie et Melvin (équipe M).
+
 => Mise en commun la semaine prochaine pour décider de la ligne directrice du reste du projet.
