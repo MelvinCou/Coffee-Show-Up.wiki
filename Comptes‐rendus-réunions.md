@@ -23,3 +23,23 @@ Aspect du jeu à définir.
 * Réflexion sur le scénario autour d'une énigme "audio-imagé) => Mélodie et Melvin (équipe M).
 
 => Mise en commun la semaine prochaine pour décider de la ligne directrice du reste du projet.
+
+# Réunion du 19/09/24
+**Sujet de la réunion :** Présentation des scénarios préparés par les 2 équipes
+
+## Enigme "objet":
+L'énigme serait autour d'un coffre verrouillé. On aurait accès à différents outils permettant d'ouvrir la serrure du coffre. Dans le lot, il y aurait des outils aidant à avancer, d'autre bloquant la suite du jeu et forçant le joueur à revenir en arrière. Il aurait aussi accès à un livre contenant des indices lui permettant de faire les bons choix.
+
+## Enigme "audio-animé"
+### Thème des dinosaures
+L'idée serait une sorte de chasse au dinosaures et la découverte des raisons de leur extinction. Le joueur devra d'abord analyser des coordonnées pour trouver le cratère de la comète ayant détruit les dinosaures. Ensuite, il devra faire des "fouilles" afin de trouver un squelette de dinosaures qu'il identifiera par la suite. La scène finale serait la représentation 3D de l'arrivée de la comète sur terre.
+
+### Thème de l'astronomie
+L'énigme tournerait autour du système solaire. Le but du jeu serait de placer les différentes planètes au bon endroit. Le joueur aurait accès à des indices audios et visuels dans le livre mis à sa disposition. Les planètes seraient placées en "drag and drop" sur les emplacements vides du système. Si le bon emplacement est trouvé, alors la planète se mettra à effectuer sa révolution autour du soleil, puis sa rotation sur elle-même. Sinon, elle aurait un comportement "étrange" (à déterminer)
+
+## Tableau choisi
+Tous les sujets sont très intéressants, mais le choix final s'est posé sur le thème astronomie devant le temps disponible pour effectuer le projet et la complexité technique que pourrait représenter les autres projets.
+
+## Actions pour la semaine prochaine et la suivante : 
+- Avancée sur le cahier des charges qui comprendra le parcours utilisateur, les spécifications fonctionnelles et les spécifications techniques.
+- Mise en commun le jeudi 3 octobre avant la mise au propre pour le rendu du 6 octobre.
