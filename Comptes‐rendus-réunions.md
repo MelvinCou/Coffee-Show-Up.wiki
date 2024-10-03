@@ -43,3 +43,21 @@ Tous les sujets sont très intéressants, mais le choix final s'est posé sur le
 ## Actions pour la semaine prochaine et la suivante : 
 - Avancée sur le cahier des charges qui comprendra le parcours utilisateur, les spécifications fonctionnelles et les spécifications techniques.
 - Mise en commun le jeudi 3 octobre avant la mise au propre pour le rendu du 6 octobre.
+
+# Réunion du 03/10/2024
+**Sujet de la réunion :** Construction du cahier des charges
+
+_Document final disponible dans le repo._
+### Résumé du parcours utilisateur 
+- Le joueur lance l'application et arrive sur l'accueil du jeu, il peut alors choisir un tableau
+- Suite à la sélection du tableau système solaire, le joueur aura accès à un tutoriel via une carte "tuto"
+- Le placement et la reconnaissance de la carte soleil lance le jeu
+- L'application dessinera des emplacements ou le joueur pourra poser les cartes planètes (à noter que les cartes ne contiendront que des infos descriptives de la planète ainsi que sa photo sans son nom)
+- Selon la position choisie (bonne ou mauvaise), une animation de cette planète est lancée
+- Le joueur aura accès à des indices via des cartes et via les emplacements vides (audio et visuel)
+- Le joueur pourra interagir avec le système solaire (mettre en pause, etc...)
+- Le jeu se terminera dès que le joueur aura placé correctement toutes les planètes
+- Son avancée sera enregistré dans l'application - profil unique
+
+## Actions pour la semaine prochaine
+=> remettre au propre le cahier des charges avant le prochain FU
