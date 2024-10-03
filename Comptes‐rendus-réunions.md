@@ -48,7 +48,7 @@ Tous les sujets sont très intéressants, mais le choix final s'est posé sur le
 **Sujet de la réunion :** Construction du cahier des charges
 
 _Document final disponible dans le repo._
-### Résumé du parcours utilisateur 
+## Résumé du parcours utilisateur 
 - Le joueur lance l'application et arrive sur l'accueil du jeu, il peut alors choisir un tableau
 - Suite à la sélection du tableau système solaire, le joueur aura accès à un tutoriel via une carte "tuto"
 - Le placement et la reconnaissance de la carte soleil lance le jeu
