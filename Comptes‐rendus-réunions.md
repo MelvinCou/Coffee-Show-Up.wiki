@@ -61,3 +61,60 @@ _Document final disponible dans le repo._
 
 ## Actions pour la semaine prochaine
 => remettre au propre le cahier des charges avant le prochain FU
+
+# Réunion du 24/10/2024
+**Sujet de la réunion :** reprise du projet suite au refus de l'idée initiale
+
+Changement d'approche pour avoir un projet qui permette de visualiser/comprendre un objet inconnu.
+
+Quel type d'objet ? On part sur un objet inanimé, plus simple techniquement qu'un objet animé (notamment partie du corps qui bougent).
+
+On est parti de 4 objets différents, ceux-là sont classés par ordre de préférence. Le parcours utilisateur qui découle des deux premiers objets seront présentés pour être validés ou non.
+
+## 1. Machine à café
+
+### Objectif de l'application 
+Apprendre la composition et le fonctionnement d'une machine - in fine plusieurs modèles seraient disponible mais pour ce POC, on part sur un modèle en particulier.
+
+### Parcours utilisateur:
+1- Lancement de l'application, vue caméra avec un message indiquant de scanner le marqueur
+
+2- Détection du marqueur, message indiquant le chargement en cours
+
+3- Éléments mécaniques qui sort du marqueur
+
+4- Objet 3D placé en perpendiculaire du marqueur
+
+5- Clique sur les différents éléments par l'utilisateur, avec explications de leur rôle
+
+6- Animation montrant la machine en fonctionnement, Play/Pause possible par l'utilisateur
+
+7- Suppression de l’objet 3D avant un nouveau scan (réapparition de l’écran de départ)
+
+8- Historique des marqueurs scannés, avec possibilité de revoir les anciennes animations - à placer sur un plan
+
+## 2. Meuble
+
+### Objectif de l'application 
+Apprendre la composition et le fonctionnement d'une machine - in fine plusieurs modèles seraient disponible mais pour ce POC, on part sur un modèle en particulier.
+
+### Parcours utilisateur:
+1- Lancement application, vue caméra avec un message indiquant de scanner le marqueur
+
+2- Scan du marqueur au niveau du manuel, apparition de l'objet 3D
+
+3- Étapes par étapes, indication des instructions, avec animations
+
+4- Possibilité de scanner une page en particulier pour partir de cette étape là
+
+5- Validation d’une étape par un utilisateur, play/pause sur une animation
+
+6- Screenshot de la vue par utilisateur pour plus de liberté si construit en même temps qu’il regarde l’animation - Dans un second temps, possibilité de lancer uniquement l’animation
+
+## 3. Voiture
+Pas de détails pour le moment.
+## 4. Lego
+Pas de détails pour le moment.
+
+## Actions semaine en cours et prochaine : 
+Suite à la validation par Fangh du premier objet, écriture au propre du cahier des charges à débuter.
