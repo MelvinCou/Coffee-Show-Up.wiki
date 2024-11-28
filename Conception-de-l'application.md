@@ -1,3 +1,17 @@
+# Contexte du projet
+**Nom du projet :** Coffee Show Up
+
+**Cible :** adultes, possédant une machine à café
+
+**Résumé de l’application :**
+
+Amateur de café, ne vous vous êtes jamais demandé comment votre chère machine fonctionnait ? Grâce à cette application, les dessous de votre machine n'auront plus de secret pour vous.
+
+Coffee show up vous montre tout ce qui se passe à l'intérieur, de la réserve d'eau jusqu'au précieux nectar. De plus, si vous avez perdu la notice (comme 95% des utilisateur·rice·s), vous avez la possibilité de passer au mode entretien, qui vous montreront par étape, le nettoyage de votre machine.
+
+Pour les plus bricoleur·se·s, un mode maintenance sera disponible à l'avenir, simulant divers cas de panne accompagnés de leurs solutions.
+
+
 # Cahier des charges
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
