@@ -72,6 +72,6 @@ Le sujet contient une description succinte des changements, en utilisant l'impé
 
 La description permet de détailler plus en profondeur les motivations derrière le changement. Les règles sont les mêmes que pour la partie Sujet.
 
-## Review des pull request
+## Review des pull requests
 
 La ou les personnes désignées pourront faire la review de la pull request d'un des collaborateurs. Elle concernera le code, mais aussi le bon fonctionnement de l'application. Les régressions éventuelles devront être détectées lors de cette review. Vous pourrez vous baser sur la fiche suivante pour voir les différentes fonctionnalités en place, et noter les éventuels bug détectés. [Fiche Review](https://docs.google.com/spreadsheets/d/1vtvc59OE8DInqHpu-PN8hSBnEWpICtmrx6ljp-hC2BQ/edit?gid=1029903011#gid=1029903011)
