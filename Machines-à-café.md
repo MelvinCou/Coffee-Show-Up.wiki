@@ -2,7 +2,7 @@
 
 ## Schéma
 
-![image](https://github.com/user-attachments/assets/4ef4a0f7-0612-4117-aaae-9f3144d999eb)
+![Machine à café](https://github.com/user-attachments/assets/622a0833-673b-4abf-94cb-6b36b35b264f)
 
 ## Parties principales
 
