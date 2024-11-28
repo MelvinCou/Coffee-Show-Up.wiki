@@ -4,7 +4,7 @@ Nommez la branche selon ce schéma : **[type]/[issue-numero]-[issue-name]**.
 
 ### Les types de branches :
 
-- feature: Ajout d’une nouvelle fonctionnalité;
+- feat: Ajout d’une nouvelle fonctionnalité;
 
 - fix: Correction d’un bug;
 
@@ -22,7 +22,7 @@ Nommez la branche selon ce schéma : **[type]/[issue-numero]-[issue-name]**.
 
 **Quelques exemples** :
 
-feature/27-add-users-controller
+feat/27-add-users-controller
 
 hotfix/621-profile-page-error/
 
