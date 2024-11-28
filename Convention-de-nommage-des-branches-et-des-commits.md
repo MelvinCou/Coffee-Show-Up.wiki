@@ -4,7 +4,7 @@ Nommez la branche selon ce schéma : **[type]/[issue-numero]-[issue-name]**.
 
 ### Les types de branches :
 
-- feat: Ajout d’une nouvelle fonctionnalité;
+- feature: Ajout d’une nouvelle fonctionnalité;
 
 - fix: Correction d’un bug;
 
