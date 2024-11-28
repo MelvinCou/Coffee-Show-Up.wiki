@@ -12,3 +12,15 @@
 - valve à 3 trois voies
 - porte dosette
 - réservoir d'eau
+- module électrique
+
+## Parties spécifiques
+
+- chambre de mousse / collecteur de café
+- flotteur du réservoir d'eau
+- capteurs
+  - température (boiler)
+  - thermostat de sécurité
+  - capteur du niveau d'eau ou capteur à effet Hall
+  - interrupteur Reed (déclenché par capteur niveau eau)
+  - capteur de fermeture du couvercle
