@@ -5,7 +5,7 @@
 
 **Résumé de l’application :**
 
-Amateur de café, ne vous vous êtes jamais demandé comment votre chère machine fonctionnait ? Grâce à cette application, les dessous de votre machine n'auront plus de secret pour vous.
+Amateur·rice·s de café, ne vous vous êtes jamais demandé comment votre chère machine fonctionnait ? Grâce à cette application, les dessous de votre machine n'auront plus de secret pour vous.
 
 Coffee show up vous montre tout ce qui se passe à l'intérieur, de la réserve d'eau jusqu'au précieux nectar. De plus, si vous avez perdu la notice (comme 95% des utilisateur·rice·s), vous avez la possibilité de passer au mode entretien, qui vous montreront par étape, le nettoyage de votre machine.
 
