@@ -1,0 +1,1 @@
+Ce diagramme illustre le passage d'un état à un autre de l'application. Il décrit aussi les actions possible (ou non) dans chaque cas.
