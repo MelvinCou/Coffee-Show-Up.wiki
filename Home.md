@@ -1,1 +1,1 @@
-Welcome to the Enigma-Stack wiki!
+Welcome to the Coffee Show Up wiki!
