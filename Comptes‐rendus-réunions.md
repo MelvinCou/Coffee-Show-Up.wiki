@@ -118,3 +118,18 @@ Pas de détails pour le moment.
 
 ## Actions semaine en cours et prochaine : 
 Suite à la validation par Fangh du premier objet, écriture au propre du cahier des charges à débuter.
+
+
+# Réunion du 29/11/2024
+**Sujet de la réunion :** Détails des animations de l'application
+Mode fonctionnement classique :
+- introduction capsule
+- circuit hydrique
+- chauffage de l'eau
+- café coulant dans une tasse
+
+Mode entretien : 
+- détartrage
+  - remplissage du réservoir avec eau + solution de détartrage
+  - vidange, puis répétition
+- lavage à la main (eau + savon) de certains éléments
