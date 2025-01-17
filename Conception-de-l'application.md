@@ -68,5 +68,5 @@ href="file:///C:/Users/melod/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 # Diagramme d'états de l'application
 Ce diagramme illustre le passage d'un état à un autre de l'application. Il décrit aussi les actions possible (ou non) dans chaque cas.
 <p align="center">
-<img src="https://github.com/user-attachments/assets/507c527b-9ac9-4d14-9806-395b59e6aec7" width="40%" height="700px">
+<img src="https://github.com/user-attachments/assets/3e7578df-ee13-453e-bf38-ce2ee1b609aa" width="40%" height="700px">
 </p>
