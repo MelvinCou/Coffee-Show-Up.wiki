@@ -33,7 +33,7 @@ href="file:///C:/Users/melod/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 <body link="#1155CC" vlink="#1155CC">
 
 
-1 | L'utilisateur lance   l'application. La vue caméra se déclenche. Un message explicatif apparait   indiquant la nécessité de scanner le marqueur | Passage vers la vue caméra au lancement | AR Foundation - XR Origin
+1 | L'utilisateur lance   l'application. La vue caméra se déclenche. Un message explicatif apparait   indiquant la nécessité de scanner le marqueur | Passage vers la vue caméra au lancement | Vuforia - ARCamera
 -- | -- | -- | --
   |   | Affichage   du message tutorial (avec une version audio) associé à un cadran mimant un   scan | InputSystem   pour le message, voir si utilisable pour le cadran
 2 | L'utilisateur   scanne la machine à café| Détection du modèle target | Vuforia - model tracking
