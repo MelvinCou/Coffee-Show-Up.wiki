@@ -36,12 +36,10 @@ href="file:///C:/Users/melod/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 1 | L'utilisateur lance   l'application. La vue caméra se déclenche. Un message explicatif apparait   indiquant la nécessité de scanner le marqueur | Passage vers la vue caméra au lancement | AR Foundation - XR Origin
 -- | -- | -- | --
   |   | Affichage   du message tutorial (avec une version audio) associé à un cadran mimant un   scan | InputSystem   pour le message, voir si utilisable pour le cadran
-2 | L'utilisateur   scanne un marqueur, message indiquant le chargement en cours | Détection du   marqueur | AR   Foundation - image tracking : association marqueur/modèle
-  |   | Déclenchement   de l'écran de chargement | Mise en   place d'un loader
-3 | Représentation   3D de la machine "sort" du marqueur | Apparition   de la répresentation 3D de la machine à café correspondante au marqueur | Spawn   de la machine avec animation d'apparition : utilisation de dotween
+2 | L'utilisateur   scanne la machine à café| Détection du modèle target | Vuforia - model tracking
+3 | Représentation  3D de la machine apparait | Apparition   de la répresentation 3D de la machine à café correspondante | Spawn de la machine par Vuforia
   |   |   | Modélisation de la machine à café - vue d'ensemble
-  |   |   | Choix   de la dimension pour s'adapter au mieux à    l'espace et pour le confort utilisateur
-4 | L'utilisateur   intéragit avec la représentation 3D : clique sur les différents élements   composant la machine, explications de leur rôle, peut faire tourner sur elle   même la representation 3D | Décomposition   de la machine en plusieurs élements indépendants | Etude sur un modèle de machine à café pour connaître ses   différents composants et fonctionnement
+4 | L'utilisateur   interagit avec la représentation 3D : clique sur les différents élements   composant la machine, explications de leur rôle, peut faire tourner sur elle   même la représentation 3D | Décomposition   de la machine en plusieurs éléments indépendants | Étude sur un modèle de machine à café pour connaître ses   différents composants et fonctionnement
   |   |   | Modélisation   3D des gros élements
   |   |   | Vue   éclatée pour faciliter la distinction entre les différents composants
   |   | Explications   audio selon l'élement sélectionné | Trigger   audio au clic de l'utilisateur
